@@ -1,0 +1,81 @@
+
+VAR Estimation Results:
+========================= 
+Endogenous variables: shadow_proxy_alt2, gdp_growth, shock_index 
+Deterministic variables: const 
+Sample size: 22 
+Log Likelihood: -50.878 
+Roots of the characteristic polynomial:
+0.4596 0.4596 0.4374
+Call:
+VAR(y = var_model_data_alt2, p = 1, type = "const")
+
+
+Estimation results for equation shadow_proxy_alt2: 
+================================================== 
+shadow_proxy_alt2 = shadow_proxy_alt2.l1 + gdp_growth.l1 + shock_index.l1 + const 
+
+                     Estimate Std. Error t value Pr(>|t|)  
+shadow_proxy_alt2.l1   0.8242     0.2910   2.832   0.0110 *
+gdp_growth.l1         -0.7395     0.3332  -2.219   0.0395 *
+shock_index.l1         3.7052     3.1233   1.186   0.2509  
+const                  3.1191     1.7875   1.745   0.0981 .
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Residual standard error: 1.695 on 18 degrees of freedom
+Multiple R-Squared: 0.3484,	Adjusted R-squared: 0.2398 
+F-statistic: 3.208 on 3 and 18 DF,  p-value: 0.04787 
+
+
+Estimation results for equation gdp_growth: 
+=========================================== 
+gdp_growth = shadow_proxy_alt2.l1 + gdp_growth.l1 + shock_index.l1 + const 
+
+                     Estimate Std. Error t value Pr(>|t|)    
+shadow_proxy_alt2.l1   0.7760     0.2670   2.907 0.009408 ** 
+gdp_growth.l1         -0.5320     0.3057  -1.740 0.098881 .  
+shock_index.l1         1.9059     2.8654   0.665 0.514402    
+const                  7.1500     1.6400   4.360 0.000378 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Residual standard error: 1.555 on 18 degrees of freedom
+Multiple R-Squared: 0.3223,	Adjusted R-squared: 0.2093 
+F-statistic: 2.853 on 3 and 18 DF,  p-value: 0.06618 
+
+
+Estimation results for equation shock_index: 
+============================================ 
+shock_index = shadow_proxy_alt2.l1 + gdp_growth.l1 + shock_index.l1 + const 
+
+                     Estimate Std. Error t value Pr(>|t|)  
+shadow_proxy_alt2.l1 -0.04283    0.02056  -2.083   0.0518 .
+gdp_growth.l1         0.04232    0.02354   1.798   0.0890 .
+shock_index.l1        0.45238    0.22064   2.050   0.0552 .
+const                -0.13269    0.12628  -1.051   0.3073  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Residual standard error: 0.1198 on 18 degrees of freedom
+Multiple R-Squared: 0.3664,	Adjusted R-squared: 0.2608 
+F-statistic:  3.47 on 3 and 18 DF,  p-value: 0.03792 
+
+
+
+Covariance matrix of residuals:
+                  shadow_proxy_alt2 gdp_growth shock_index
+shadow_proxy_alt2            2.8745    1.77049    -0.10946
+gdp_growth                   1.7705    2.41944    -0.09017
+shock_index                 -0.1095   -0.09017     0.01435
+
+Correlation matrix of residuals:
+                  shadow_proxy_alt2 gdp_growth shock_index
+shadow_proxy_alt2            1.0000     0.6714      -0.539
+gdp_growth                   0.6714     1.0000      -0.484
+shock_index                 -0.5390    -0.4840       1.000
+
+

@@ -1,0 +1,31 @@
+
+Call:
+lm(formula = electricity_growth ~ inflation + industry_share + 
+    trade_open + factor(iso3c), data = measurement_data_alt2)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-14.4599  -2.1917   0.0283   2.4793  16.3608 
+
+Coefficients:
+                  Estimate Std. Error t value Pr(>|t|)    
+(Intercept)      13.317460   3.539683   3.762 0.000218 ***
+inflation        -0.174608   0.058309  -2.995 0.003076 ** 
+industry_share   -0.160738   0.129422  -1.242 0.215621    
+trade_open        0.002491   0.027305   0.091 0.927386    
+factor(iso3c)EGY -3.769525   1.604168  -2.350 0.019701 *  
+factor(iso3c)IDN  0.336930   2.375212   0.142 0.887331    
+factor(iso3c)IND -2.957923   1.307650  -2.262 0.024711 *  
+factor(iso3c)LKA -3.723694   1.513355  -2.461 0.014672 *  
+factor(iso3c)MAR -6.207752   1.727557  -3.593 0.000406 ***
+factor(iso3c)NPL -2.118128   2.185919  -0.969 0.333656    
+factor(iso3c)PAK -6.638670   1.639358  -4.050  7.2e-05 ***
+factor(iso3c)PHL -4.959721   1.627314  -3.048 0.002598 ** 
+factor(iso3c)VNM  2.725713   3.200468   0.852 0.395363    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 4.371 on 212 degrees of freedom
+Multiple R-squared:  0.3006,	Adjusted R-squared:  0.261 
+F-statistic: 7.593 on 12 and 212 DF,  p-value: 1.225e-11
+

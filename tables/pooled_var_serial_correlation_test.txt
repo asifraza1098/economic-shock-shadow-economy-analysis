@@ -1,0 +1,6 @@
+
+	Portmanteau Test (asymptotic)
+
+data:  Residuals of VAR object var_model
+Chi-squared = 22.604, df = 36, p-value = 0.96
+

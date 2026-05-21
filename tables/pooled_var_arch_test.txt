@@ -1,0 +1,6 @@
+
+	ARCH (multivariate)
+
+data:  Residuals of VAR object var_model
+Chi-squared = 102, df = 180, p-value = 1
+

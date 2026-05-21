@@ -1,0 +1,24 @@
+$JB
+
+	JB-Test (multivariate)
+
+data:  Residuals of VAR object var_model
+Chi-squared = 40.181, df = 6, p-value = 4.197e-07
+
+
+$Skewness
+
+	Skewness only (multivariate)
+
+data:  Residuals of VAR object var_model
+Chi-squared = 15.491, df = 3, p-value = 0.001442
+
+
+$Kurtosis
+
+	Kurtosis only (multivariate)
+
+data:  Residuals of VAR object var_model
+Chi-squared = 24.69, df = 3, p-value = 1.792e-05
+
+

@@ -1,0 +1,38 @@
+---------------------------------------------------
+Dynamic Panel VAR estimation, two-step GMM 
+---------------------------------------------------
+Transformation: Forward orthogonal deviations 
+Group variable: country_id 
+Time variable: year 
+Number of observations = 210 
+Number of groups = 10 
+Obs per group: min = 21 
+               avg = 21 
+               max = 21 
+Number of instruments = 30 
+
+========================================================================
+                       shadow_proxy_std  gdp_growth_std  shock_index_std
+------------------------------------------------------------------------
+lag1_shadow_proxy_std   0.1442           -0.4104         -0.2743        
+                       (0.2040)          (0.3428)        (0.2012)       
+lag1_gdp_growth_std     0.2938           -0.2205         -0.2937        
+                       (0.2077)          (0.1886)        (0.3448)       
+lag1_shock_index_std    0.9577           -1.0851          0.3436 *      
+                       (0.6099)          (0.7491)        (0.1460)       
+const                  -1.5625           -0.3050         -0.6955        
+                       (1.2809)          (0.2312)        (0.6389)       
+========================================================================
+*** p < 0.001; ** p < 0.01; * p < 0.05
+
+---------------------------------------------------
+Instruments for  equation
+ Standard
+  
+ GMM-type
+  Dependent vars: L(2, 3)
+  Collapse =  TRUE 
+---------------------------------------------------
+
+Hansen test of overid. restrictions: chi2(18) = 0 Prob > chi2 = 1
+(Robust, but weakened by many instruments.)

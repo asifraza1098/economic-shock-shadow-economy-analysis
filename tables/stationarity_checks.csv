@@ -1,0 +1,4 @@
+variable,transformation,adf_statistic,p_value
+shadow_proxy,Residual from MTA-style measurement model,-4.344696629023841,0.011231512941028803
+gdp_growth,Annual GDP growth rate,-3.303444238923408,0.0911883001495267
+shock_index,Bounded overlapping shock index,-1.8869593391368091,0.6154440612812155

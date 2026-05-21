@@ -1,0 +1,20 @@
+variable_name,description,source_or_construction
+country,Country name,WDI metadata
+iso3c,Three-letter country code,WDI metadata
+year,Calendar year,WDI metadata
+real_gdp,GDP in constant 2015 US dollars,World Development Indicators: NY.GDP.MKTP.KD
+gdp_growth,Annual GDP growth rate,World Development Indicators: NY.GDP.MKTP.KD.ZG
+industry_share,"Industry including construction, value added as percent of GDP",World Development Indicators: NV.IND.TOTL.ZS
+inflation,"Consumer price inflation, annual percent",World Development Indicators: FP.CPI.TOTL.ZG
+electricity_pc,Electric power consumption in kWh per capita,World Development Indicators: EG.USE.ELEC.KH.PC
+trade_open,Trade as percent of GDP,World Development Indicators: NE.TRD.GNFS.ZS
+electricity_growth,Log difference growth rate of electric power consumption per capita,Constructed as 100 times log difference of electricity_pc
+log_real_gdp,Natural logarithm of real GDP,Constructed as log(real_gdp)
+shadow_proxy,Baseline MTA-style residual proxy for shadow economic activity,"Residual from electricity_growth on inflation, industry_share, and country fixed effects"
+financial_crisis,"Dummy equal to 1 for 2008 and 2009, 0 otherwise",Constructed manually based on global financial crisis years
+covid_shock,"Dummy equal to 1 for 2020 and 2021, 0 otherwise",Constructed manually based on COVID shock years
+inflation_shock,Dummy equal to 1 when inflation exceeds country-specific 75th percentile,Constructed using country-specific inflation threshold
+gdp_contraction,Dummy equal to 1 when GDP growth is negative,Constructed from gdp_growth
+shock_index,Baseline overlapping shock index using four shock components,"Average of financial_crisis, covid_shock, inflation_shock, and gdp_contraction"
+shock_index_alt1,Alternative shock index excluding inflation shock,"Average of financial_crisis, covid_shock, and gdp_contraction"
+shadow_proxy_alt2,Alternative MTA-style shadow proxy including trade openness in measurement model,Residual from alternative measurement model including trade_open
